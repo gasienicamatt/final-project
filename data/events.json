@@ -1,0 +1,47 @@
+[
+    {
+        "id": 0,
+        "name": "BLUESHIFT BIG BAND FF VI Live",
+        "date": "2026-12-03",
+        "location": "1821 W Hubbard St Unit 307, Chicago, IL",
+        "category": "Music",
+        "description": "Live jazz and big band arrangements of the Final Fantasy VI soundtrack.",
+        "image": "uploads\/blueshiftband.jpg"
+    },
+    {
+        "id": 1,
+        "name": "Video Game Jam (Music Jam)",
+        "date": "2026-12-18",
+        "location": "4116 N Clark St, Chicago, IL",
+        "category": "Music",
+        "description": "Community video game soundtrack jam featuring Kevin and the Quicksavers and a special guest; attendees can bring instruments to play along.",
+        "image": "uploads\/vgm.png"
+    },
+    {
+        "id": 2,
+        "name": "IGDA Holiday Cheer Hackathon",
+        "date": "2026-12-18",
+        "location": "Online ",
+        "category": "Hackathon",
+        "description": "Two-week community game jam hosted by the International Game Developers Association (IGDA) for developers building over the holiday break.",
+        "image": "uploads\/holidayhackathon.png"
+    },
+    {
+        "id": 3,
+        "name": "Playtest Planet (5th Annual)",
+        "date": "2026-12-19",
+        "location": "3650 W Wrightwood Ave, Chicago, IL",
+        "category": "Playtesting",
+        "description": "Playtest local, community-developed independent games while supporting a good cause.",
+        "image": "uploads\/playtestplanet.png"
+    },
+    {
+        "id": 4,
+        "name": "Indie Video Game Developer Meetup",
+        "date": "2026-12-20",
+        "location": "Online",
+        "category": "Playtesting",
+        "description": "We are a bunch of very laid back developers who come together twice a month to blow off steam and nerd out a little bit.\nWe talk about games that we are developing, games we have played lately, games we played as kids... pretty much anything that anyone wants to talk about.\n\nWe encourage members to bring works in progress for critique and feedback any time.\nSo come on out to a meetup or two, you will have a good time talking games with us.",
+        "image": "uploads\/indiedevassoc.png"
+    }
+]

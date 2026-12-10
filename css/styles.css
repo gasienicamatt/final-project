@@ -1,0 +1,185 @@
+body
+{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: lightcyan;
+    font-size:30px;
+    font-family: "Times New Roman", Times, serif;
+    margin: 0 auto;
+    width: 90%;
+    height: 90%;
+    outline: black;
+}
+
+
+footer
+{
+    font-size: 10px;
+    margin-top: auto;
+}
+
+head
+{
+    color: #FFB8F4;
+}
+
+h1
+{
+    font-size: 2em;
+}
+h2
+{
+    font-size: 1.8em;
+}
+p
+{
+    font-size: 1.5em;
+}
+
+.errors_class
+{
+    margin: 25px;
+    font-size: 1.5em;
+    padding: 20px;
+    width: auto;
+    color: white;
+    background-color: red;
+}
+
+.container{
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(400px, 1fr));
+    gap: 50px;
+    grid-row-gap: 50px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.card
+{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background-color: #FFB8F4;
+    border-radius: 30px;
+}
+
+/*Displaying with flex so they may hopefully stay on the bottom of the card*/
+.card_buttons
+{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin-top: auto; /* Absorbs any leftover space above the buttons */
+}
+
+/*Set all car buttons to be super big to fill the whole space*/
+.card_buttons form, .card_buttons button, .card_buttons input[type="submit"], .card_buttons input[type="button"]
+{
+    width: 100%;
+    margin: 0;
+}
+
+/*Button design*/
+button, input[type="submit"], input[type="button"],input[type="file"]::file-selector-button
+{
+    box-sizing: border-box;
+    padding: 4px 8px;
+    font-size: 1.5em;
+    background-color: #98028b;
+    color: #ffffff;
+    border: 2px solid #ff30ec;
+    border-radius: 6px;
+}
+button:hover, input[type="submit"]:hover, input[type="button"]:hover
+{
+    box-sizing: border-box;
+    padding: 4px 8px;
+    font-size: 1.5em;
+    background-color: #ff30ec;
+    color: #98028b;
+    border: 2px solid #ff30ec;
+    border-radius: 6px;
+}
+
+input[type="file"]::file-selector-button
+{
+    box-sizing: border-box;
+    padding: 10px 20px;
+    font-size: 2.5em;
+    background-color: #98028b;
+    color: #ffffff;
+    border: 2px solid #ff30ec;
+    border-radius: 6px;
+}
+/*Hover for file selector*/
+input[type="file"]::file-selector-button:hover
+{
+    box-sizing: border-box;
+    padding: 10px 20px;
+    font-size: 2.5em;
+    background-color: #ff30ec;
+    color: #98028b;
+    border: 2px solid #ff30ec;
+    border-radius: 6px;
+}
+
+  /*Design for all inputs */
+input[type="text"], input[type="date"], select, textarea
+{
+    box-sizing: border-box;
+    font-size: 1.2em;
+    padding: 8px 12px;
+    width: 30%;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+/*Card input design */
+.card input[type="text"], .card input[type="date"], .card select, .card textarea
+{
+    box-sizing: border-box;
+    font-size: 1.2em;
+    padding: 8px 12px;
+    width: 100%;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.card:hover
+{
+    box-shadow: 0 8px 16px 0 rgba(0,0,150,0.8);
+}
+
+/* Formatting for the add a new event window*/
+.add-group
+{
+    background-color: #FFB8F4;
+    border-radius: 30px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+/*Round the box around each image */
+img
+{
+    border-radius: 15px 15px 15px 15px;
+}
+
+.info
+{
+    padding: 30px;
+}
+
+footer
+{
+    font-size: 40px;
+    padding-top:20px;
+    padding-bottom:20px;
+    text-align: center;
+}
