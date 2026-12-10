@@ -21,7 +21,7 @@ $cardAnchor = 'event-' . htmlspecialchars($event['id']);
         <input type="text" id="edit_name_<?= htmlspecialchars($event['id']) ?>" name="event_name" value="<?= htmlspecialchars($event['name']) ?>" required>
     </div>
 
-    <!-- Image - Maybe find a way to let user replace it if there's time but idk rn i wanna sleep :<-->
+    <!-- Image - Maybe find a way to let user replace it if there's time-->
     <img src="<?= $event['image'] ?>" alt="Current Image" width = 100%>
 
     <!-- Date -->

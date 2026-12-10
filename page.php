@@ -31,7 +31,7 @@ if ($action === 'ConfirmDelete' && $eventId !== null && $eventId !== false)
     JSONencodeAndUpdate($events);
 }
 
-// Handle Saving Edits
+// Handle editing
 if ($action === 'SaveEdit' && $eventId !== null && $eventId !== false)
 {
     $events = JSONdecode();
@@ -49,6 +49,7 @@ if ($action === 'SaveEdit' && $eventId !== null && $eventId !== false)
     }
 
     // Check if the user selected a replacement image
+    //This will no longer work since it caused a lot of issues. IT's removed
     $hasNewImage = (isset($_FILES['image_upload']) && $_FILES['image_upload']['error'] !== UPLOAD_ERR_NO_FILE);
     if ($hasNewImage) {
         // Reuse your existing upload.php (sets $image or appends to $errors)
@@ -69,7 +70,7 @@ if ($action === 'SaveEdit' && $eventId !== null && $eventId !== false)
         JSONencodeAndUpdate($events);
     } else
     {
-        // Keep the card in Edit mode if validation failed
+        // Keep the card ebitable
         $action = 'Edit';
     }
 }
@@ -121,7 +122,7 @@ if ($action === 'SaveEdit' && $eventId !== null && $eventId !== false)
                         include_once(__DIR__ . '/includes/filter.php');
 
                        ?><h2>Events</h2><?php
-                        // Draw cards (passing $action and $eventId so inline Edit/Delete knows which card is active)
+                        // Draw cards
                         drawCards($events, $action, $eventId, $selectedCategory);
                         break;
                 }
